@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="./style/plan.css" />
+    <title>coffeeroasters</title>
+  </head>
+  <body>
+    <!-- Header section -->
+    <header>
+      <div class="container d-flex align-items-center justify-content-between">
+        <img id="logo" src="./assets/Logo.svg" alt="logo" />
+        <nav class="d-none d-md-flex d-lg-flex">
+          <ul class="navbar-nav flex-row gap-5">
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./index.html"
+                >HOME</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./about.html"
+                >ABOUT US</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./plan.html"
+                >Create your plan</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile nav -->
+        <nav class="navbar navbar-light sticky-top d-block d-md-none">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <img class="offcanvaslogo" src="./assets/Logo.svg" alt="logo" />
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase active" href="./index.html">
+                    Home
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="./about.html">
+                    About Us
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="./plan.html">
+                    Create your plan
+                  </a>
+                </li>
+              </ul>
+
+              <form class="d-flex mt-4" role="search">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                />
+                <button class="btn btn-color text-sc-color" type="submit">
+                  Search
+                </button>
+              </form>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="hero w-100 d-flex justify-content-between rounded-4">
+          <div
+            class="heroElements w-100 d-flex flex-column justify-content-center align-items-center align-items-md-start rounded-4"
+          >
+            <h1
+              class="text-sc-color mb-0 text-center text-md-start animate__animated animate__zoomIn wow delayAnimate"
+            >
+              Create plan
+            </h1>
+            <p
+              class="mt-4 text-sc-color mb-0 fw-normal text-center text-md-start animate__animated animate__zoomIn wow delayAnimate"
+            >
+              Coffee the way you wanted it to be. For coffee delivered tomorrow,
+              or next week. For whatever brew method you use. For choice, for
+              convenience, for quality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- How it order Steps -->
+    <div class="orderSteps">
+      <div
+        class="container background-dark d-flex flex-column justify-content-center"
+      >
+        <img
+          class="d-none d-md-flex"
+          src="./assets/Step Indicators.svg"
+          alt="How It Works Steps"
+        />
+        <div class="threeBoxs d-flex flex-column flex-md-row">
+          <div class="box animate__animated animate__zoomIn wow">
+            <h1 class="number text-center text-md-start">01</h1>
+            <h3
+              class="text-primary-dark text-center text-md-start text-sc-color"
+            >
+              Pick your <br />
+              coffee
+            </h3>
+            <p class="text-center text-md-start text-sc-color">
+              Select from our evolving range of artisan coffees. Our beans are
+              ethically sourced and we pay fair prices for them. There are new
+              coffees in all profiles every month for you to try out.
+            </p>
+          </div>
+          <div class="box animate__animated animate__zoomIn wow">
+            <h1 class="number text-center text-md-start">02</h1>
+            <h3
+              class="text-primary-dark text-center text-md-start text-sc-color"
+            >
+              Choose the <br />
+              frequency
+            </h3>
+            <p class="text-center text-md-start text-sc-color">
+              Customize your order frequency, quantity, even your roast style
+              and grind type. Pause, skip or cancel your subscription with no
+              commitment through our online portal.
+            </p>
+          </div>
+          <div class="box animate__animated animate__zoomIn wow">
+            <h1 class="number text-center text-md-start">03</h1>
+            <h3
+              class="text-primary-dark text-center text-md-start text-sc-color"
+            >
+              Receive and <br />
+              enjoy!
+            </h3>
+            <p class="text-center text-md-start text-sc-color">
+              We ship your package within 48 hours, freshly roasted. Sit back
+              and enjoy award-winning world-class coffees curated to provide a
+              distinct tasting experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- how to drink coffee -->
+    <div class="drinkCoffee">
+      <div
+        class="container d-flex flex-column flex-md-column flex-lg-row justify-content-start justify-content-md-between"
+      >
+        <div class="leftsection animate__animated animate__fadeInLeft wow">
+          <ul class="list-unstyled">
+            <li>
+              <a
+                class="d-flex gap-3 fw-bold text-capitalize active text-decoration-none"
+                href="#collapseOne"
+              >
+                <h1 class="titleNum">01</h1>
+                <h1 class="title">Preferences</h1>
+              </a>
+              <hr />
+            </li>
+            <li>
+              <a
+                class="d-flex gap-3 fw-bold text-capitalize text-decoration-none"
+                href="#collapseTwo"
+              >
+                <h1 class="titleNum">02</h1>
+                <h1 class="title">Bean Type</h1>
+              </a>
+              <hr />
+            </li>
+            <li>
+              <a
+                class="d-flex gap-3 fw-bold text-capitalize text-decoration-none"
+                href="#collapseThree"
+              >
+                <h1 class="titleNum">03</h1>
+                <h1 class="title">Quantity</h1>
+              </a>
+              <hr />
+            </li>
+            <li>
+              <a
+                class="d-flex gap-3 fw-bold text-capitalize text-decoration-none"
+                href="#collapseFour"
+              >
+                <h1 class="titleNum">04</h1>
+                <h1 class="title">Grind Option</h1>
+              </a>
+              <hr />
+            </li>
+            <li>
+              <a
+                class="d-flex gap-3 fw-bold text-capitalize text-decoration-none"
+                href="#collapseFive"
+              >
+                <h1 class="titleNum">05</h1>
+                <h1 class="title">Deliveries</h1>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="rightsection animate__animated animate__fadeInRight wow">
+          <div class="accordion border-0" id="accordionExample">
+            <div class="accordion-item border-0">
+              <h2 class="accordion-header border-0">
+                <button
+                  class="accordion-button bg-white border-0"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  <span class="accordionTitle"
+                    >How do you drink your coffee?</span
+                  >
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse border-0 collapse show"
+                data-bs-parent="#accordionExample"
+              >
+                <div
+                  class="accordion-body d-flex flex-column flex-md-row gap-3 border-0"
+                >
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Capsule</h1>
+                    <p class="text-primary-dark mb-0">
+                      Compatible with Nespresso systems and similar brewers
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Filter</h1>
+                    <p class="text-primary-dark mb-0">
+                      For pour over or drip methods like Aeropress, Chemex, and
+                      V60
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Espresso</h1>
+                    <p class="text-primary-dark mb-0">
+                      Dense and finely ground beans for an intense,flavorful
+                      experience
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0">
+              <h2 class="accordion-header border-0">
+                <button
+                  class="accordion-button collapsed bg-white border-0"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  <span class="accordionTitle">What type of coffee?</span>
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div
+                  class="accordion-body d-flex flex-column flex-md-row gap-3 border-0"
+                >
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Single Origin</h1>
+                    <p class="text-primary-dark mb-0">
+                      Distinct, high quality coffee from a specific family-owned
+                      farm
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Decaf</h1>
+                    <p class="text-primary-dark mb-0">
+                      Just like regular coffee,except the caffeine has been
+                      removed
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Blended</h1>
+                    <p class="text-primary-dark mb-0">
+                      Combination of two or <br />
+                      three dark roasted beans of organic coffees
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0">
+              <h2 class="accordion-header border-0">
+                <button
+                  class="accordion-button collapsed bg-white border-0"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  <span class="accordionTitle">How much would you like?</span>
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div
+                  class="accordion-body d-flex flex-column flex-md-row gap-3 border-0"
+                >
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">250g</h1>
+                    <p class="text-primary-dark mb-0">
+                      Perfect for the solo drinker. Yields about 12 delicious
+                      cups.
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">500g</h1>
+                    <p class="text-primary-dark mb-0">
+                      Perfect option for a couple. Yields about 40 delectable
+                      cups.
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">1000g</h1>
+                    <p class="text-primary-dark mb-0">
+                      Perfect for offices and events. Yields about 90 delightful
+                      cups.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0">
+              <h2 class="accordion-header border-0">
+                <button
+                  class="accordion-button collapsed bg-white border-0"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  <span class="accordionTitle">Want us to grind them?</span>
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div
+                  class="accordion-body d-flex flex-column flex-md-row gap-3 border-0"
+                >
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Wholebean</h1>
+                    <p class="text-primary-dark mb-0">
+                      Best choice if you cherish the full sensory experience
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Filter</h1>
+                    <p class="text-primary-dark mb-0">
+                      For drip or pour-over coffee methods such as V60 or
+                      Aeropress
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Cafetiére</h1>
+                    <p class="text-primary-dark mb-0">
+                      Course ground beans specially suited for french press
+                      coffee
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0">
+              <h2 class="accordion-header border-0">
+                <button
+                  class="accordion-button collapsed bg-white border-0"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFive"
+                  aria-expanded="false"
+                  aria-controls="collapseFive"
+                >
+                  <span class="accordionTitle"
+                    >How often should we deliver?</span
+                  >
+                </button>
+              </h2>
+              <div
+                id="collapseFive"
+                class="accordion-collapse collapse"
+                data-bs-parent="#accordionExample"
+              >
+                <div
+                  class="accordion-body d-flex flex-column flex-md-row gap-3 border-0"
+                >
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Every week</h1>
+                    <p class="text-primary-dark mb-0">
+                      $7.20 per shipment.Includes free first-class shipping.
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Every 2 weeks</h1>
+                    <p class="text-primary-dark mb-0">
+                      $9.60 per shipment.Includes free priority shipping.
+                    </p>
+                  </div>
+                  <div
+                    class="sectionCard d-flex flex-column justify-content-center"
+                  >
+                    <h1 class="text-primary-dark">Every month</h1>
+                    <p class="text-primary-dark mb-0">
+                      $12.00 per shipment.Includes free priority shipping.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--order summery-->
+          <div class="orderSummery d-flex flex-column align-items-center">
+            <div class="summary background-dark rounded-2">
+              <h6 class="fw-normal text-uppercase">Order Summary</h6>
+              <p class="mb-0">
+                “I drink my coffee using <span class="dash"> _____</span>, with
+                a <span class="dash"> _____</span> type of bean.
+                <span class="dash"> _____</span> , sent to me
+                <span class="dash"> _____</span>.”
+              </p>
+            </div>
+
+            <!-- Button trigger modal -->
+            <button
+              type="button"
+              class="btnPlan border-0 rounded-2"
+              data-bs-toggle="modal"
+              data-bs-target="#exampleModal"
+            >
+              Create your plan
+            </button>
+
+            <!-- Modal -->
+            <div
+              class="modal fade"
+              id="exampleModal"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header background-dark">
+                    <h1
+                      class="modal-title fs-5 text-sc-color"
+                      id="exampleModalLabel"
+                    >
+                      Order Summary
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">
+                    <p class="mb-0 SummeryOrder text-primary-dark">
+                      “I drink my coffee using as
+                      <span class="textHelight"> Filter </span>, with a
+                      <span class="textHelight"> Decaf </span> type of bean.
+                      <span class="textHelight"> 250g </span>ground ala
+                      Cafetiére , sent to me
+                      <span class="textHelight">Every Week.</span>”
+                    </p>
+                    <p class="isCorrect">
+                      Is this correct? You can proceed to checkout or go back to
+                      plan selection if something is off. Subscription discount
+                      codes can also be redeemed at the checkout.
+                    </p>
+                  </div>
+                  <div class="modal-footer d-flex justify-content-between">
+                    <h2>$14.00/ mo</h2>
+                    <button
+                      type="button"
+                      class="btnCheckout background-primary text-sc-color rounded-2 border-0"
+                    >
+                      Checkout
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div
+        class="container background-dark d-flex flex-column flex-md-row align-items-center justify-content-between px-md-3"
+      >
+        <img
+          id="logo"
+          src="./assets/Footer Logo.svg"
+          alt="logo"
+          class="pb-4 pb-md-0"
+        />
+        <ul
+          class="list-unstyled d-flex justify-content-center align-items-center p-0 m-0 pb-4 pb-md-0"
+        >
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./index.html"
+              >HOME</a
+            >
+          </li>
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./about.html"
+              >ABOUT US</a
+            >
+          </li>
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./plan.html"
+              >Create your plan</a
+            >
+          </li>
+        </ul>
+
+        <div class="socialMedia mx-auto mx-md-3">
+          <a href="https://www.facebook.com/" target="_blank">
+            <img src="./assets/facebook.svg" alt="facebook icon" />
+          </a>
+          <a href="https://x.com/" target="_blank">
+            <img src="./assets/x.svg" alt="x icon" />
+          </a>
+          <a href="https://www.instagram.com/" target="_blank">
+            <img src="./assets/instgram.svg" alt="instgram icon" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="./js/plan.js"></script>
+
+    <!--woo js-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+  </body>
+</html>

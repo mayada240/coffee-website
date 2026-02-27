@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="./style/about.css" />
+    <title>coffeeroasters</title>
+  </head>
+  <body>
+    <!-- Header section -->
+    <header>
+      <div class="container d-flex align-items-center justify-content-between">
+        <img id="logo" src="./assets/Logo.svg" alt="logo" />
+        <nav class="d-none d-md-flex d-lg-flex">
+          <ul class="navbar-nav flex-row gap-5">
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./index.html"
+                >HOME</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./about.html"
+                >ABOUT US</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="fw-bold text-uppercase text-decoration-none"
+                href="./plan.html"
+                >Create your plan</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile nav -->
+        <nav class="navbar navbar-light sticky-top d-block d-md-none">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <!-- <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                Coffee Roasters
+              </h5> -->
+              <img class="offcanvaslogo" src="./assets/Logo.svg" alt="logo" />
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase active" href="./index.html">
+                    Home
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="./about.html">
+                    About Us
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-uppercase" href="./plan.html">
+                    Create your plan
+                  </a>
+                </li>
+              </ul>
+
+              <form class="d-flex mt-4" role="search">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Search"
+                  aria-label="Search"
+                />
+                <button class="btn btn-color text-sc-color" type="submit">
+                  Search
+                </button>
+              </form>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div
+          class="hero w-100 d-flex align-items-center justify-content-between rounded-4"
+        >
+          <div
+            class="heroElements d-flex flex-column align-items-center align-items-md-start justify-content-center rounded-4"
+          >
+            <h1
+              class="text-sc-color mb-0 text-center text-md-start animate__animated animate__zoomIn wow delayAnimate"
+            >
+              About Us
+            </h1>
+            <p
+              class="mt-4 text-sc-color mb-0 fw-normal text-center text-md-start animate__animated animate__zoomIn wow delayAnimate"
+            >
+              Coffeeroasters began its journey of exotic discovery in 1999,
+              highlighting stories of coffee from around the world. We have
+              since been dedicated to bring the perfect cup - from bean to brew
+              - in every shipment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!--Our commitment section-->
+    <section>
+      <div class="container d-flex flex-column flex-md-row align-items-center">
+        <img src="./assets/Bitmap.jpg" alt="Our commitment" />
+        <div class="right">
+          <h1
+            class="d-flex flex-column flex-md-row align-items-center text-primary-dark text-center text-md-start animate__animated animate__fadeInRight wow"
+          >
+            Our commitment
+          </h1>
+          <p
+            class="d-flex flex-column flex-md-row align-items-center text-primary-dark fw-normal text-center text-md-start animate__animated animate__fadeInRight wow"
+          >
+            We’re built on a simple mission and a commitment to doing good along
+            the way. We want to make it easy for you to discover and brew the
+            world’s best coffee at home. It all starts at the source. To locate
+            the specific lots we want to purchase, we travel nearly 60 days a
+            year trying to understand the challenges and opportunities in each
+            of these places. We collaborate with exceptional coffee growers and
+            empower a global community of farmers through with well above
+            fair-trade benchmarks. We also offer training, support farm
+            community initiatives, and invest in coffee plant science. Curating
+            only the finest blends, we roast each lot to highlight tasting
+            profiles distinctive to their native growing region.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--Uncompromising quality section-->
+    <div class="UncomQuality">
+      <div
+        class="container background-dark d-flex justify-content-center rounded-3"
+      >
+        <div
+          class="twoside d-flex flex-column flex-md-column flex-lg-row align-items-center"
+        >
+          <div class="leftside animate__animated animate__fadeInLeft wow">
+            <h1 class="text-sc-color text-center text-lg-start">
+              Uncompromising quality
+            </h1>
+            <p
+              class="text-sc-color fw-normal text-center text-md-center text-lg-start"
+            >
+              Although we work with growers who pay close attention to all
+              stages of harvest and processing, we employ, on our end, a
+              rigorous quality control program to avoid over-roasting or baking
+              the coffee dry. Every bag of coffee is tagged with a roast date
+              and batch number. Our goal is to roast consistent, user-friendly
+              coffee, so that brewing is easy and enjoyable.
+            </p>
+          </div>
+
+          <div class="rightside">
+            <img
+              id="quality"
+              src="./assets/Bitmapquality.jpg"
+              alt="Uncompromising quality"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Our headquarters Section-->
+    <div class="headquarters">
+      <div class="container d-flex flex-column flex-md-column">
+        <h1 class="text-center text-md-start">Our headquarters</h1>
+        <div
+          class="threeBoxs d-flex flex-column flex-md-row align-items-center"
+        >
+          <div
+            class="box d-flex flex-column justify-content-center align-items-center align-items-md-start animate__animated animate__zoomIn wow"
+          >
+            <img src="./assets/UK Map.svg" alt="United Kingdom map" />
+            <h3 class="text-primary-dark text-center text-md-start">
+              United Kingdom
+            </h3>
+            <p class="text-center text-md-start">
+              68 Asfordby Rd <br />
+              Alcaston <br />
+              SY6 1YA <br />
+              +44 1241 918425
+            </p>
+          </div>
+          <div
+            class="box d-flex flex-column justify-content-center align-items-center align-items-md-start animate__animated animate__zoomIn wow"
+          >
+            <img src="./assets/Canada Map.svg" alt="Canada map" />
+            <h3 class="text-primary-dark text-center text-md-start">Canada</h3>
+            <p class="text-center text-md-start">
+              1528 Eglinton Avenue <br />
+              Toronto <br />
+              Ontario M4P 1A6 <br />
+              +1 416 485 2997
+            </p>
+          </div>
+          <div
+            class="box d-flex flex-column justify-content-center align-items-center align-items-md-start animate__animated animate__zoomIn wow"
+          >
+            <img src="./assets/Australia Map.svg" alt="Australia map" />
+            <h3 class="text-primary-dark text-center text-md-start">
+              Australia
+            </h3>
+            <p class="text-center text-md-start">
+              36 Swanston Street <br />
+              Kewell <br />
+              Victoria <br />
+              +61 4 9928 3629
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div
+        class="container background-dark d-flex flex-column flex-md-row align-items-center justify-content-between px-md-3"
+      >
+        <img
+          id="logo"
+          src="./assets/Footer Logo.svg"
+          alt="logo"
+          class="pb-4 pb-md-0"
+        />
+        <ul
+          class="list-unstyled d-flex justify-content-center align-items-center p-0 m-0 pb-4 pb-md-0"
+        >
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./index.html"
+              >HOME</a
+            >
+          </li>
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./about.html"
+              >ABOUT US</a
+            >
+          </li>
+          <li>
+            <a
+              class="fw-bold text-uppercase text-decoration-none"
+              href="./plan.html"
+              >Create your plan</a
+            >
+          </li>
+        </ul>
+
+        <div class="socialMedia mx-auto mx-md-3">
+          <a href="https://www.facebook.com/" target="_blank">
+            <img src="./assets/facebook.svg" alt="facebook icon" />
+          </a>
+          <a href="https://x.com/" target="_blank">
+            <img src="./assets/x.svg" alt="x icon" />
+          </a>
+          <a href="https://www.instagram.com/" target="_blank">
+            <img src="./assets/instgram.svg" alt="instgram icon" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <!--woo js-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+  </body>
+</html>
